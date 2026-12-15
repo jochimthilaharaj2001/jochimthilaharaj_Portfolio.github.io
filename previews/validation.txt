@@ -1,0 +1,6 @@
+Browser: Chrome / Playwright
+Widths: 320, 375, 480, 680, 768, 900, 1024, 1280, 1440, 1920
+Passed: responsive overflow, hero proportions, three project dialogs, focus containment and restoration, Escape, mobile navigation, email clipboard, marquee controls, UR GURU hover, reduced motion, image assets, navigation targets, CV response.
+JavaScript errors: 0
+Local HTTP errors: 0
+External link destinations preserved from original portfolio; remote account availability not tested.
